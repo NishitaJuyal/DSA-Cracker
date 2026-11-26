@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/NishitaJuyal/DSA-Cracker/tree/master/0009-palindrome-number) |
 | [3360-stone-removal-game](https://github.com/NishitaJuyal/DSA-Cracker/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
